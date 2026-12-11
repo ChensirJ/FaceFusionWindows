@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+Models/
+GGUF/
+HeadRuntime/
+head-engine/
+video-engine/
+python/
+*.onnx
+*.safetensors
+*.gguf
+*.exe
+*.zip
+*.mp4
